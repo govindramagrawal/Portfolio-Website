@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[CONTACT] — Govind Ram Agrawal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a class="nav-logo" href="index.html">Govind Ram Agrawal</a>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <button class="nav-theme-btn" id="theme-toggle" title="Toggle theme">☀</button>
+      <ul class="nav-links">
+        <li><a href="projects.html">[PROJECTS]</a></li>
+        <li><a href="experience.html">[EXPERIENCE]</a></li>
+        <li><a href="resume.html">[RESUME]</a></li>
+        <li><a href="contact.html">[CONTACT]</a></li>
+    </div>
+  </nav>
+
+
+  <!-- PAGE HEADER -->
+  <div class="page-header fade-in" style="padding-bottom:32px;">
+    <div class="section-label">CONTACT_NODE_004</div>
+    <h1 class="section-title" style="margin-bottom:0;">Get In Touch.</h1>
+  </div>
+
+  <!-- CONTACT CONTENT -->
+  <div class="contact-page">
+
+    <!-- Left: contact details -->
+    <div class="contact-info-col fade-in">
+      <div class="section-label" style="margin-bottom:20px;">[ CONTACT_DETAILS ]</div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">✉</div>
+        <div class="contact-detail-body">
+          <label>EMAIL</label>
+          <a href="mailto:mirdul.govind@gmail.com">mirdul.govind@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📞</div>
+        <div class="contact-detail-body">
+          <label>PHONE</label>
+          <a href="tel:+919511081303">+91 – 9511081303</a>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">🔗</div>
+        <div class="contact-detail-body">
+          <label>LINKEDIN</label>
+          <a href="https://www.linkedin.com/in/govind-ram-agrawal" target="_blank" rel="noopener">
+            linkedin.com/in/govind-ram-agrawal
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📍</div>
+        <div class="contact-detail-body">
+          <label>LOCATION</label>
+          <span>Haryana, India</span>
+        </div>
+      </div>
+
+      <div style="margin-top:28px;">
+        <div class="section-label" style="margin-bottom:10px;">[ AVAILABLE ]</div>
+      </div>
+    </div>
+
+    <!-- Right: contact form -->
+    <div class="contact-form-col fade-in">
+      <div class="section-label" style="margin-bottom:20px;">[ SEND_MESSAGE ]</div>
+
+      <form id="contact-form" action="mailto:mirdul.govind@gmail.com" method="POST" enctype="text/plain">
+
+        <div class="form-group">
+          <label>FULL_NAME</label>
+          <input type="text" name="name" placeholder="Your name" required autocomplete="name" />
+        </div>
+
+        <div class="form-group">
+          <label>EMAIL</label>
+          <input type="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+        </div>
+
+        <div class="form-group">
+          <label>SUBJECT</label>
+          <input type="text" name="subject" placeholder="Regarding..." required />
+        </div>
+
+        <div class="form-group">
+          <label>MESSAGE</label>
+          <textarea name="message" placeholder="Your message here..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width:100%;padding:14px;font-size:12px;cursor:pointer;">
+          SEND_MESSAGE →
+        </button>
+
+      </form>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-left">©2026_GOVIND-RAM-AGRAWAL</span>
+    <div class="footer-links">
+      <a href="https://github.com/govindramagrawal/" target="_blank" rel="noopener">[GITHUB]</a>
+      <a href="https://www.linkedin.com/in/govind-ram-agrawal" target="_blank" rel="noopener">[LINKEDIN]</a>
+      <a href="resume.html">[RESUME]</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
